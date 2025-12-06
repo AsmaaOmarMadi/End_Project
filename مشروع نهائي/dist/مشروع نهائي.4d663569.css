@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f7f7f7;
+  min-height: 100vh;
+  display: flex;
+}
+
+header {
+  color: #fff;
+  text-align: center;
+  background: #222;
+  width: 100%;
+  padding: 20px;
+}
+
+.sidebar {
+  background: #333;
+  width: 200px;
+  height: calc(100vh - 60px);
+  padding-top: 20px;
+  position: fixed;
+  top: 60px;
+  left: 0;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar a {
+  color: #ddd;
+  padding: 12px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.sidebar a:hover {
+  color: #fff;
+  background: #444;
+}
+
+main {
+  width: calc(100% - 200px);
+  margin-left: 200px;
+  padding: 20px;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+form {
+  gap: 10px;
+  margin: 20px 0;
+  display: flex;
+}
+
+input {
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  color: #fff;
+  cursor: pointer;
+  background: #2a79ff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+}
+
+button:hover {
+  background: #145cff;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+.cardSetContainer, .cardsContainer {
+  margin-top: 20px;
+}
+
+.card-set, .card {
+  background: #fff;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px #0000001a;
+}
+/*# sourceMappingURL=مشروع نهائي.4d663569.css.map */

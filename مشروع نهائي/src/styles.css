@@ -1,0 +1,110 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  background: #f7f7f7;
+}
+
+/* Header */
+header {
+  width: 100%;
+  background: #222;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #333;
+  padding-top: 20px;
+  height: calc(100vh - 60px);
+  position: fixed;
+  top: 60px;
+  left: 0;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 15px;
+  color: #ddd;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background: #444;
+  color: #fff;
+}
+
+/* Main */
+main {
+  margin-left: 200px;
+  padding: 20px;
+  width: calc(100% - 200px);
+}
+
+/* Pages */
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Forms */
+form {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  flex: 1;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #2a79ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #145cff;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+/* Sets & Cards */
+.cardSetContainer, .cardsContainer {
+  margin-top: 20px;
+}
+
+.card-set, .card {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 10px;
+}

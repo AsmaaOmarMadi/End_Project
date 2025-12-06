@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Night</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/مشروع%20نهائي.4d663569.css">
+  </head>
+
+  <body>
+    <header>
+      <h1>Study Night</h1>
+    </header>
+
+    <nav class="sidebar">
+      <ul>
+        <li><a data-cy="nav-home" href="#" id="navHome">Home</a></li>
+        <li><a data-cy="nav-card-set" href="#" id="navCardSet">Card Set</a></li>
+        <li><a data-cy="nav-about" href="#" id="navAbout">About</a></li>
+      </ul>
+    </nav>
+
+    <main id="app">
+
+      <!-- HOME PAGE -->
+      <section id="homePage" class="page active">
+        <h2>Welcome to Study Night</h2>
+        <p>A simple flashcard app to help you study smarter!</p>
+      </section>
+
+      <!-- CARD SET PAGE -->
+      <section id="cardSetPage" class="page">
+        <h2>Flashcard Sets</h2>
+
+        <!-- Create Set Form -->
+        <form data-cy="create-set-form" id="createSetForm">
+          <input type="text" placeholder="Set Name" data-cy="set-name" id="setNameInput" required="">
+          <button type="submit">Create Set</button>
+          <span class="error" data-cy="set-error"></span>
+        </form>
+
+        <!-- Card Sets Container -->
+        <div class="cardSetContainer" data-cy="card-set-container"></div>
+
+        <hr>
+
+        <!-- Add Card Form -->
+        <form data-cy="add-card-form" id="addCardForm">
+          <input type="text" placeholder="Question" data-cy="card-question" id="cardQuestionInput" required="">
+          <input type="text" placeholder="Answer" data-cy="card-answer" id="cardAnswerInput" required="">
+          <button type="submit">Add Card</button>
+          <span class="error" data-cy="card-error"></span>
+        </form>
+
+        <!-- Cards Container -->
+        <div class="cardsContainer" data-cy="cards-container"></div>
+      </section>
+
+      <!-- ABOUT PAGE -->
+      <section id="aboutPage" class="page">
+        <h2>About This App</h2>
+        <p>
+          Study Night is a flashcard tool built to help learners create, review,
+          and test their knowledge.
+        </p>
+      </section>
+    </main>
+
+    <!-- JavaScript -->
+    <script type="module" src="/مشروع%20نهائي.1fcc916e.js"></script>
+  
+
+</body></html>

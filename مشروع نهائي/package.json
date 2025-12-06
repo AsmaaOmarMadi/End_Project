@@ -1,0 +1,35 @@
+{
+  "name": "study-night",
+  "version": "1.0.0",
+  "description": "Study Night - flashcard app (Udacity project)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "parcel src/index.html --port 1235",
+    "build": "parcel build src/index.html --dist-dir dist",
+    "gulp": "gulp",
+    "test:unit": "mocha --exit",
+    "test:e2e": "npx cypress run",
+    "lint": "eslint \"src/**/*.js\"",
+    "format": "prettier --write \"src/**/*.js\"",
+    "prepare": "echo ESLint skipped"
+  },
+  "devDependencies": {
+    "chai": "^4.3.7",
+    "cypress": "^12.0.0",
+    "eslint": "^8.0.0",
+    
+    "gulp": "^4.0.2",
+    "gulp-cli": "^2.3.0",
+    "gulp-shell": "^0.7.0",
+    "mocha": "^10.0.0",
+    "parcel": "^2.0.0",
+    "prettier": "^2.8.0"
+  },
+  
+  "directories": {
+    "test": "test"
+  },
+  "keywords": [],
+  "author": ""
+}
